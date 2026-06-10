@@ -72,8 +72,6 @@ python app.py
 | Bandpass Filter | ✅ |
 | FFT → BPM | ✅ |
 | OpenCV Dashboard | ✅ |
-output:
-<img width="1919" height="1023" alt="Screenshot 2026-06-05 203557" src="https://github.com/user-attachments/assets/5ddffaea-724d-4ba2-8c3b-c8d8db445c1b" />
 
 ---
 
